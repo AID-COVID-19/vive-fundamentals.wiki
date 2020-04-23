@@ -9,7 +9,7 @@ Social traffic application, which will allow users to identify in real time plac
 
 ### How works (MVP):
 
-Anonymously record the user's status about SARS-COVID-19, having 4 possible options to choose one:
+1. Anonymously record the user's status about SARS-COVID-19, having 4 possible options to choose one:
 
 a. I have never had COVID-19.
 b. I was diagnosed with COVID-19 and I am in recovery.
@@ -24,6 +24,7 @@ b. MODERATE RISK: If he answered c or d. (orange color)
 c. LOW RISK: If he answered e. (green color)
 
 3. Make another questions:
+
 a. ¿Are you an essential worker?
 b. (if yes... ) Select your industry occupation: Health, Transport, Wholesale, Other ...
 
