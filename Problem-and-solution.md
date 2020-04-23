@@ -11,22 +11,22 @@ Social traffic application, which will allow users to identify in real time plac
 
 1. Anonymously record the user's status about SARS-COVID-19, having 4 possible options to choose one:
 
-a. I have never had COVID-19.
-b. I was diagnosed with COVID-19 and I am in recovery.
-c. I had contact with a person diagnosed with COVID-19, I had symptoms but I have already recovered.
-d. I was diagnosed with COVID-19 but have already recovered.
-e. I tested positive in the antibody test for SARS-COVID-19.
+* I have never had COVID-19.
+* I was diagnosed with COVID-19 and I am in recovery.
+* I had contact with a person diagnosed with COVID-19, I had symptoms but I have already recovered.
+* I was diagnosed with COVID-19 but have already recovered.
+* I tested positive in the antibody test for SARS-COVID-19.
 
 2. Classify the user given him a color:
 
-a. HIGH RISK: If he answered a or b. (red color)
-b. MODERATE RISK: If he answered c or d. (orange color)
-c. LOW RISK: If he answered e. (green color)
+* HIGH RISK: If he answered a or b. (red color)
+* MODERATE RISK: If he answered c or d. (orange color)
+* LOW RISK: If he answered e. (green color)
 
 3. Make another questions:
 
-a. ¿Are you an essential worker?
-b. (if yes... ) Select your industry occupation: Health, Transport, Wholesale, Other ...
+* ¿Are you an essential worker?
+* (if yes... ) Select your industry occupation: Health, Transport, Wholesale, Other ...
 
 4. Draw a real time heat map, with search places capabilities, using location and the above classification.
 
